@@ -32,6 +32,11 @@ export class PermissionsGuard implements CanActivate {
     const request = context.switchToHttp().getRequest<AuthenticatedRequest>();
     const { user } = request;
 
+    // 如果用户是超级管理员，直接允许访问
+    if (user?.username === 'admin') {
+      return true;
+    }
+
     // 检查用户是否具有所需的权限
     return this.checkPermissions(user, requiredPermissions);
   }

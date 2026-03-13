@@ -3,6 +3,7 @@ import { IsNotEmpty, IsOptional } from 'class-validator';
 
 export class CreateMenuDto {
   @IsNotEmpty({ message: '菜单名不能为空' })
+  @ApiProperty({ description: '菜单名' })
   title: string;
 
   @ApiProperty({
