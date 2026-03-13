@@ -10,7 +10,7 @@ import { convertToTree } from 'src/utils/tree';
 import { CacheService } from 'src/cache/cache.service';
 import { filterPermissions } from 'src/utils/filterPermissions';
 import { rolesToMenus } from 'src/utils/rolesToMenus';
-import { FindMenuListDto } from './dto/findMenu.dto';
+import { FindMenuListDto } from './dto/find-menu.dto';
 import { UpdateMenuDto } from './dto/update-menu.dto';
 import {
   JwtPayload,

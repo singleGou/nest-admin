@@ -16,7 +16,7 @@ import { CreateMenuDto } from './dto/create-menu.dto';
 import type { AuthenticatedRequest } from 'src/common/interfaces/auth-request.interface';
 import { PermissionsGuard } from 'src/common/guards/permissions.guard';
 import { Permissions } from 'src/common/decorators/permissions.decorator';
-import { FindMenuListDto } from './dto/findMenu.dto';
+import { FindMenuListDto } from './dto/find-menu.dto';
 import { UpdateMenuDto } from './dto/update-menu.dto';
 
 @Controller('menu')
